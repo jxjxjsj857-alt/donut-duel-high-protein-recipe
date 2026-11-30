@@ -5,12 +5,12 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const RECIPE = `High-Protein Donuts — 1 kg Flour
 
-Dough: 1000 g bread flour, 12 g instant yeast, 120 g sugar, 15 g salt, 2 eggs (100 g), 420 ml warm milk (38°C), 80 g soft butter.
-Mix flour, yeast, sugar and salt; add eggs and milk; knead 8 min, add butter, knead 8 min more until smooth and elastic. Rest 10 min.
+Dough: 1000 g bread flour, 12 g instant yeast, 120 g sugar, 15 g salt, 2 eggs (100 g), 450 ml warm milk (38°C), 80 g soft butter.
+Mix flour, yeast, sugar and salt; add eggs and milk; rest 20 min, then knead 8 min, add butter, knead 8 min more until smooth and elastic.
 First rise: 60 min at 26°C until doubled. Roll 1.5 cm thick, cut 8 cm rings, rest 30 min until puffy.
-Fry at 175°C, 60–75 sec per side, until deep golden; drain 1 min on a rack.
+Fry at 175°C, 60–75 sec per side, until deep golden and pillowy; drain 1 min on a rack.
 Toppings: (1) Vanilla glaze — 200 g icing sugar, 3 tbsp milk, 1 tsp vanilla; dip warm donuts. (2) Cinnamon sugar — 150 g sugar, 2 tsp cinnamon; toss hot donuts.
-Tips: (1) Keep oil at 175°C — cooler oil soaks in grease, hotter burns the outside while the inside stays raw. (2) Do not over-proof: puffy, not wobbly, or rings collapse in the fryer. (3) Rest the dough 10 min after kneading so the strong flour relaxes and donuts stay soft.`;
+Tips: (1) Keep oil at 175°C — cooler oil soaks in grease, hotter burns the outside while the inside stays raw. (2) Do not over-proof: puffy, not wobbly, or rings collapse in the fryer. (3) Knead until the dough passes the windowpane test — strong flour needs full gluten development, then a rest, or donuts turn tough instead of soft.`;
 
 // The gate only accepts UTF-8 text of 1 to 1000 characters, not only
 // whitespace. Fail loudly instead of writing an entry that cannot win.
